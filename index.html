@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ประวัตส่วนตัว — ชื่อของคุณ</title>
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* เล็กน้อยสำหรับการตั้งค่าเพิ่มเติม */
+    .glass { background: rgba(255,255,255,0.6); backdrop-filter: blur(6px); }
+  </style>
+</head>
+<body class="min-h-screen bg-gradient-to-br from-slate-50 to-sky-50 text-slate-800">
+  <!-- Navbar -->
+  <header class="sticky top-0 z-50 bg-white/60 backdrop-blur border-b border-slate-200">
+    <div class="max-w-5xl mx-auto px-4 py-3 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-lg bg-gradient-to-br from-indigo-500 to-pink-500 flex items-center justify-center text-white font-semibold">N</div>
+        <div>
+          <div class="text-lg font-semibold"> นายนวพล มารอด</div>
+          <div class="text-sm text-slate-500">ประวัตส่วนตัว</div>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium">
+        <a href="#about" class="hover:text-indigo-600">About</a>
+        <a href="#skills" class="hover:text-indigo-600">Skills</a>
+        <a href="#experience" class="hover:text-indigo-600">Experience</a>
+        <a href="#contact" class="hover:text-indigo-600">Contact</a>
+      </nav>
+
+      <div class="md:hidden">
+        <!-- mobile menu button (non-functional placeholder) -->
+        <button aria-label="menu" class="p-2 rounded-md hover:bg-slate-100">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main content -->
+  <main class="max-w-5xl mx-auto px-4 py-10">
+    <section class="grid md:grid-cols-3 gap-8 items-center">
+      <!-- Image (ผู้ใช้ใส่เอง) -->
+      <div class="md:col-span-1 flex justify-center md:justify-start">
+        <!-- วางรูปที่นี่: เปลี่ยน src เป็นไฟล์รูปของคุณ -->
+        <img src="c:\Users\nawap\Downloads\495075607_3956112134627538_4737237215079713298_n.png" alt="รูปของฉัน" class="w-48 h-48 md:w-56 md:h-56 object-cover rounded-2xl shadow-lg border border-white"/>
+      </div>
+
+      <!-- Intro -->
+      <div class="md:col-span-2 space-y-4">
+        <h1 class="text-3xl md:text-4xl font-extrabold">สวัสดีครับ — ผม นายนวพล</h1>
+        <p class="text-slate-600">เป็นนักเรียน ปวช 2 แผนก It ที่เทคนิคเลย</p>
+
+        <div class="flex flex-wrap gap-3 mt-4">
+          <a href="#contact" class="inline-flex items-center px-4 py-2 rounded-lg bg-indigo-600 text-white shadow hover:scale-[1.01]">ติดต่อผม/ฉัน</a>
+          <a href="#experience" class="inline-flex items-center px-4 py-2 rounded-lg border border-slate-200">ดูประสบการณ์</a>
+        </div>
+
+        <div class="mt-6 grid grid-cols-2 sm:grid-cols-4 gap-3">
+          <div class="p-3 glass rounded-lg text-center">
+            <div class="text-sm font-semibold">อายุ</div>
+            <div class="text-lg">16</div>
+          </div>
+          <div class="p-3 glass rounded-lg text-center">
+            <div class="text-sm font-semibold">สัญชาติ</div>
+            <div class="text-lg">ไทย</div>
+          </div>
+          <div class="p-3 glass rounded-lg text-center">
+            <div class="text-sm font-semibold">อีเมล</div>
+            <div class="text-sm">nawaphon@gmail.com</div>
+          </div>
+          <div class="p-3 glass rounded-lg text-center">
+            <div class="text-sm font-semibold">ที่อยู่</div>
+            <div class="text-sm">จังหวัดเลย , ประเทศ ไทย</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="mt-12 bg-white rounded-2xl p-6 shadow-sm border">
+      <h2 class="text-2xl font-bold">About</h2>
+      <p class="mt-3 text-slate-600 leading-relaxed">Lorem ipsum dolor sit amet consectetur adipiscing elit. Sit amet consectetur adipiscing elit quisque faucibus ex. Adipiscing elit quisque faucibus ex sapien vitae pellentesque.</p>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="mt-8 grid md:grid-cols-3 gap-6">
+      <div class="md:col-span-2 bg-white rounded-2xl p-6 shadow-sm border">
+        <h3 class="text-xl font-semibold">Skills</h3>
+        <div class="mt-4 space-y-3">
+          <div>
+            <div class="flex justify-between text-sm text-slate-500"><span>HTML / CSS</span><span>90%</span></div>
+            <div class="w-full bg-slate-100 rounded-full h-2 mt-2 overflow-hidden"><div class="h-2 rounded-full" style="width:90%; background:linear-gradient(90deg,#7c3aed,#ec4899);"></div></div>
+          </div>
+          <div>
+            <div class="flex justify-between text-sm text-slate-500"><span>JavaScript</span><span>80%</span></div>
+            <div class="w-full bg-slate-100 rounded-full h-2 mt-2 overflow-hidden"><div class="h-2 rounded-full" style="width:80%; background:linear-gradient(90deg,#06b6d4,#3b82f6);"></div></div>
+          </div>
+          <div>
+            <div class="flex justify-between text-sm text-slate-500"><span>Tool / อื่น ๆ</span><span>70%</span></div>
+            <div class="w-full bg-slate-100 rounded-full h-2 mt-2 overflow-hidden"><div class="h-2 rounded-full" style="width:70%; background:linear-gradient(90deg,#f97316,#f43f5e);"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick contact card -->
+      <aside class="bg-white rounded-2xl p-6 shadow-sm border">
+        <h4 class="text-lg font-semibold">Contact</h4>
+        <p class="mt-2 text-sm text-slate-600">คุณสามารถติดต่อได้ทางอีเมลหรือช่องทางโซเชียลด้านล่าง</p>
+        <ul class="mt-4 space-y-2 text-sm">
+          <li>อีเมล: <a href="mailto:you@example.com" class="text-indigo-600">nawaphon@gmail.com</a></li>
+          <li>โทร: <span class="text-slate-700">+66 0970541877</span></li>
+          <li>LinkedIn: <a href="#" class="text-indigo-600">linkedin.com/in/your</a></li>
+        </ul>
+      </aside>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="mt-8 bg-white rounded-2xl p-6 shadow-sm border">
+      <h3 class="text-2xl font-semibold">Experience</h3>
+      <div class="mt-4 space-y-4">
+        <div class="p-4 rounded-lg border">
+          <div class="flex items-start justify-between">
+            <div>
+              <div class="font-semibold">ตำแหน่ง — นักเรียนนักศึกษา</div>
+              <div class="text-sm text-slate-500">เดือน ปี — ปัจจุบัน</div>
+            </div>
+            <div class="text-sm text-slate-500">สถานที่</div>
+          </div>
+          <p class="mt-3 text-slate-600 text-sm">Lorem ipsum dolor sit amet consectetur adipiscing elit. Sit amet consectetur adipiscing elit quisque faucibus ex. Adipiscing elit quisque faucibus ex sapien vitae pellentesque.</p>
+        </div>
+
+        <!-- ใส่รายการอื่น ๆ ได้ -->
+      </div>
+    </section>
+
+    <!-- Contact form (simple) -->
+    <section id="contact" class="mt-8 bg-white rounded-2xl p-6 shadow-sm border">
+      <h3 class="text-2xl font-semibold">ส่งข้อความ</h3>
+      <form class="mt-4 grid grid-cols-1 md:grid-cols-2 gap-4">
+        <input class="md:col-span-1 p-3 rounded-lg border" placeholder="ชื่อ" />
+        <input class="md:col-span-1 p-3 rounded-lg border" placeholder="อีเมล" />
+        <textarea class="md:col-span-2 p-3 rounded-lg border" rows="4" placeholder="ข้อความ"></textarea>
+        <button type="submit" class="md:col-span-2 px-4 py-2 rounded-lg bg-indigo-600 text-white">ส่งข้อความ</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="mt-12 py-6 bg-white/60 border-t">
+    <div class="max-w-5xl mx-auto px-4 text-center text-sm text-slate-600">© <span id="year"></span> ชื่อของคุณ — สร้างด้วย ♥ และ TailwindCSS</div>
+  </footer>
+
+  <script>
+    // ตั้งค่าปีอัตโนมัติ
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

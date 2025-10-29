@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>รายการสินค้า (Overlay ใหม่)</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 p-8">
+
+    <header class="text-center mb-12">
+        <h1 class="text-5xl font-extrabold text-gray-800">รายการสินค้า</h1>
+        <p class="text-xl text-gray-600 mt-3">ดีไซน์ Hover Effect 4 รูปแบบใหม่</p>
+    </header>
+
+    <main class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8 max-w-7xl mx-auto">
+        
+        <div class="product-card bg-white rounded-xl shadow-lg overflow-hidden 
+                    transition-all duration-300 ease-in-out 
+                    hover:shadow-2xl hover:-translate-y-2">
+            
+            <img class="w-full h-52 object-cover" 
+                 src="https://mediam.dotlife.store/media/catalog/product/cache/3b7e899159f673788675d87d1d929a98/s/a/samsung_galaxy_watch_ultra_47mm_-_titanium_gray.001.jpeg" 
+                 alt="นาฬิกาสมาร์ทวอทช์">
+            
+            <div class="p-5">
+                <h2 class="text-xl font-semibold text-gray-800 mb-2 truncate">สมาร์ทวอทช์ Ultra</h2>
+                <p class="text-gray-600 text-sm mb-4 line-clamp-2">รุ่นล่าสุด หน้าจอ AMOLED แบตเตอรี่ทนทาน ดีไซน์พรีเมียม</p>
+                <p class="text-2xl font-bold text-indigo-600 mb-4">$299.00</p>
+                <button class="w-full bg-indigo-500 text-white py-2 rounded-lg font-medium 
+                               hover:bg-indigo-700 transition-colors duration-200">
+                    สั่งซื้อ
+                </button>
+            </div>
+        </div>
+        
+        <div class="product-card bg-white rounded-xl shadow-lg overflow-hidden transition-shadow duration-300 hover:shadow-xl">
+            
+            <img class="w-full h-52 object-cover" 
+                 src="https://cdn14.425degree.com/media/catalog/product/cache/16f787c0803d70727d149195af4aa9dd/e/d/edifier-stax-spirit-s5_web.jpg" 
+                 alt="หูฟังไร้สาย">
+            
+            <div class="p-5">
+                <h2 class="text-xl font-semibold text-gray-800 mb-2 truncate">หูฟังไร้สาย Pro</h2>
+                <p class="text-gray-600 text-sm mb-4 line-clamp-2">หูฟังตัดเสียงรบกวนคุณภาพสูง กันน้ำ พร้อมเคสชาร์จ</p>
+                <p class="text-2xl font-bold text-teal-600 mb-4">$149.50</p>
+                
+                <button class="w-full bg-transparent border-2 border-teal-500 text-teal-600 font-bold py-2 rounded-lg 
+                               hover:bg-teal-500 hover:text-white transition-all duration-300">
+                    สั่งซื้อ
+                </button>
+            </div>
+        </div>
+
+        <div class="product-card bg-white rounded-xl shadow-lg overflow-hidden group transition-shadow duration-300 hover:shadow-xl">
+            
+            <img class="w-full h-52 object-cover" 
+                 src="https://i.ebayimg.com/images/g/DOoAAOSwFa1n7swA/s-l1600.webp" 
+                 alt="เมาส์เกมมิ่ง">
+            
+            <div class="p-5">
+                <h2 class="text-xl font-semibold text-gray-800 mb-2 truncate">เมาส์เกมมิ่ง X-Fire</h2>
+                
+                <p class="text-gray-600 text-sm mb-0 max-h-0 opacity-0 
+                          group-hover:max-h-40 group-hover:opacity-100 group-hover:mb-4 
+                          transition-all duration-500 ease-in-out">
+                    เมาส์สำหรับเล่นเกม DPI สูง ปุ่มตั้งค่าได้ มาพร้อมไฟ RGB ปรับสีได้ 16.8 ล้านสี
+                </p>
+                
+                <p class="text-2xl font-bold text-pink-600 mb-4">$75.99</p>
+                <button class="w-full bg-pink-500 text-white py-2 rounded-lg font-medium 
+                               hover:bg-pink-700 transition-colors duration-200">
+                    สั่งซื้อ
+                </button>
+            </div>
+        </div>
+
+        <div class="product-card bg-white rounded-xl shadow-lg overflow-hidden group transition-shadow duration-300 hover:shadow-xl">
+            
+            <div class="overflow-hidden h-52">
+                <img class="w-full h-full object-cover transform transition-all duration-500 
+                             group-hover:scale-110 group-hover:grayscale-[50%] group-hover:opacity-90" 
+                     src="https://i.ebayimg.com/images/g/Iv4AAeSw1oRo~2h0/s-l1600.webp" 
+                     alt="คีย์บอร์ดกลไก">
+            </div>
+
+            <div class="p-5">
+                <h2 class="text-xl font-semibold text-gray-800 mb-2 truncate">คีย์บอร์ดกลไก TKL</h2>
+                <p class="text-gray-600 text-sm mb-4 line-clamp-2">คีย์บอร์ด Mechanical สวิตช์ Brown TKL พกพาง่าย ทนทาน</p>
+                <p class="text-2xl font-bold text-amber-600 mb-4">$120.00</p>
+                <button class="w-full bg-amber-500 text-white py-2 rounded-lg font-medium 
+                               hover:bg-amber-700 transition-colors duration-200">
+                    สั่งซื้อ
+                </button>
+            </div>
+        </div>
+
+        <div class="product-card bg-white rounded-xl shadow-lg overflow-hidden 
+                    transition-all duration-300 ease-in-out 
+                    hover:shadow-2xl hover:-translate-y-2">
+            
+            <img class="w-full h-52 object-cover" 
+                 src="https://img.th.my-best.com/product_images/f6d62a09a7c54cb0a714027e9da79564.jpeg?ixlib=rails-4.3.1&q=70&lossless=0&w=800&h=800&fit=clip&s=0b177a58aa9705d4ca2263e32d4ac896" 
+                 alt="กล้องแอคชั่น">
+            
+            <div class="p-5">
+                <h2 class="text-xl font-semibold text-gray-800 mb-2 truncate">กล้องแอคชั่น 4K</h2>
+                <p class="text-gray-600 text-sm mb-4 line-clamp-2">กล้อง Action Camera 4K กันน้ำ กันสั่น เลนส์มุมกว้าง</p>
+                <p class="text-2xl font-bold text-red-600 mb-4">$350.00</p>
+                <button class="w-full bg-red-500 text-white py-2 rounded-lg font-medium 
+                               hover:bg-red-700 transition-colors duration-200">
+                    สั่งซื้อ
+                </button>
+            </div>
+        </div>
+        
+        <div class="product-card bg-white rounded-xl shadow-lg overflow-hidden transition-shadow duration-300 hover:shadow-xl">
+            
+            <img class="w-full h-52 object-cover" 
+                 src="https://www.eloopthailand.com/cdn/shop/files/127_7f04bb6b-7068-4127-889e-3436071e62d0.png?v=1686580033&width=1214" 
+                 alt="พาวเวอร์แบงค์">
+            
+            <div class="p-5">
+                <h2 class="text-xl font-semibold text-gray-800 mb-2 truncate">พาวเวอร์แบงค์ 20000mAh</h2>
+                <p class="text-gray-600 text-sm mb-4 line-clamp-2">พาวเวอร์แบงค์ความจุสูง ชาร์จเร็ว รองรับ PD 3.0</p>
+                <p class="text-2xl font-bold text-blue-600 mb-4">$45.90</p>
+                
+                <button class="w-full bg-transparent border-2 border-blue-500 text-blue-600 font-bold py-2 rounded-lg 
+                               hover:bg-blue-500 hover:text-white transition-all duration-300">
+                    สั่งซื้อ
+                </button>
+            </div>
+        </div>
+
+        <div class="product-card bg-white rounded-xl shadow-lg overflow-hidden group transition-shadow duration-300 hover:shadow-xl">
+            
+            <img class="w-full h-52 object-cover" 
+                 src="https://inwfile.com/s-fs/3gsonb.jpg" 
+                 alt="เราเตอร์ Wi-Fi 6">
+            
+            <div class="p-5">
+                <h2 class="text-xl font-semibold text-gray-800 mb-2 truncate">เราเตอร์ Wi-Fi 6 Mesh</h2>
+                
+                <p class="text-gray-600 text-sm mb-0 max-h-0 opacity-0 
+                          group-hover:max-h-40 group-hover:opacity-100 group-hover:mb-4 
+                          transition-all duration-500 ease-in-out">
+                    เราเตอร์ Wi-Fi 6 Mesh System ครอบคลุมพื้นที่กว้าง สัญญาณเสถียร เชื่อมต่อได้หลายอุปกรณ์
+                </p>
+                
+                <p class="text-2xl font-bold text-green-600 mb-4">$180.00</p>
+                <button class="w-full bg-green-500 text-white py-2 rounded-lg font-medium 
+                               hover:bg-green-700 transition-colors duration-200">
+                    สั่งซื้อ
+                </button>
+            </div>
+        </div>
+
+        <div class="product-card bg-white rounded-xl shadow-lg overflow-hidden group transition-shadow duration-300 hover:shadow-xl">
+            
+            <div class="overflow-hidden h-52">
+                <img class="w-full h-full object-cover transform transition-all duration-500 
+                             group-hover:scale-110 group-hover:grayscale-[50%] group-hover:opacity-90" 
+                     src="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/MSFT-Surface-Pro-10-sneak-carousel-pivot-5?scl=1" 
+                     alt="แท็บเล็ต 10 นิ้ว">
+            </div>
+
+            <div class="p-5">
+                <h2 class="text-xl font-semibold text-gray-800 mb-2 truncate">แท็บเล็ต Pro 10 นิ้ว</h2>
+                <p class="text-gray-600 text-sm mb-4 line-clamp-2">แท็บเล็ตหน้าจอ 10 นิ้ว ความละเอียดสูง เหมาะสำหรับดูหนังและทำงาน</p>
+                <p class="text-2xl font-bold text-purple-600 mb-4">$450.00</p>
+                <button class="w-full bg-purple-500 text-white py-2 rounded-lg font-medium 
+                               hover:bg-purple-700 transition-colors duration-200">
+                    สั่งซื้อ
+                </button>
+            </div>
+        </div>
+        
+    </main>
+</body>
+</html>
